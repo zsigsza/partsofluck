@@ -1,0 +1,36 @@
+{
+    "Disaster": {
+        "prefix":[ "disaster", "event"],
+        "body": [
+            "import { DisasterGameInfo, Disaster } from \"shared/classes/disaster\";",
+            "import { formatPlateNumber } from \"shared/utils/formatting\";",
+            "import { PlayerPart } from \"shared/classes/player-part\";",
+            "import { Trove } from \"@rbxts/trove\";",
+            "",
+            "export class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Disaster extends Disaster {",
+            "\tpublic name: string = \"${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}\";",
+            "\tpublic description: string = \"it goes: ${TM_FILENAME_BASE/(.*)/${1:/downcase}/g}!\";",
+            "",
+            "\tpublic affectionType: \"player\" | \"global\" | \"part\" = \"$0\";",
+            "\ttrove: Trove = new Trove();",
+            "",
+            "\tpublic execute(affectedPart: PlayerPart, gameInfo: DisasterGameInfo, cleanupFn: () => void): Promise<Disaster> {",
+            "\t\treturn new Promise<Disaster>((resolve, _reject, onCancel) => {",
+            "\t\t\tonCancel(cleanupFn);",
+            "\t\t\tresolve(this);",
+            "\t\t});",
+            "\t}",
+            "",
+            "\tpublic cleanUp(affectedPart: PlayerPart, gameInfo: DisasterGameInfo): void {",
+            "\t\tthis.trove.clean()",
+            "\t}",
+            "",
+            "\tpublic message(gameInfo: DisasterGameInfo): string {",
+            "\t\tconst affectedSize = gameInfo.affectedPlayerParts.size();",
+            "\t\treturn `${formatPlateNumber(affectedSize)} will get: ${this.name.lower()}`;",
+            "\t}",
+            "}"
+
+		]
+    }
+}

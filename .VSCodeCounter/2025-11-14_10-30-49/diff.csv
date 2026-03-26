@@ -1,0 +1,31 @@
+"filename", "language", "TypeScript", "TypeScript JSX", "comment", "blank", "total"
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/effect-controller.ts", "TypeScript", 74, 0, 0, 11, 85
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/effects/shockwave.ts", "TypeScript", 36, 0, 0, 6, 42
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/types/roblox.d.ts", "TypeScript", 7, 0, 25, 11, 43
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/app/app.tsx", "TypeScript JSX", 0, -3, 0, 0, -3
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/black-hole.ts", "TypeScript", 135, 0, 1, 32, 168
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/explosion.ts", "TypeScript", -30, 0, 0, -9, -39
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-movedown.ts", "TypeScript", -1, 0, -1, 0, -2
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-moveup.ts", "TypeScript", -1, 0, -1, 0, -2
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-rotation.ts", "TypeScript", -1, 0, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/ufo.ts", "TypeScript", 124, 0, 0, 20, 144
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/hooks/character.ts", "TypeScript", -1, 0, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/event-service.ts", "TypeScript", 12, 0, 3, 2, 17
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/part-service.ts", "TypeScript", 30, 0, -1, 7, 36
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/round-service.ts", "TypeScript", 2, 0, 0, 0, 2
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/utils/arena.ts", "TypeScript", 47, 0, 5, 15, 67
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/utils/effects.ts", "TypeScript", 31, 0, 22, 7, 60
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/utils/hitboxes.ts", "TypeScript", 15, 0, 0, 3, 18
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/classes/disaster.ts", "TypeScript", 15, 0, 0, 2, 17
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/classes/player-part.ts", "TypeScript", 8, 0, 4, 0, 12
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/game.ts", "TypeScript", 1, 0, 0, 0, 1
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/remotes.ts", "TypeScript", 9, 0, 0, 0, 9
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-selector.ts", "TypeScript", 3, 0, 0, 1, 4
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-slice.ts", "TypeScript", 24, 0, 0, 0, 24
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/types/effects.ts", "TypeScript", 13, 0, 0, 7, 20
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/types/replicatedstorage.d.ts", "TypeScript", 12, 0, 0, 0, 12
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/arena.ts", "TypeScript", 13, 0, 3, 3, 19
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/formatting.ts", "TypeScript", 3, 0, 0, 1, 4
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/object.ts", "TypeScript", 42, 0, 0, 5, 47
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/table.ts", "TypeScript", 7, 0, 0, 2, 9
+"Total", "-", 629, -3, 60, 126, 812

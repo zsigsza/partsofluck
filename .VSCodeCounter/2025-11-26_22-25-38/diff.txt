@@ -1,0 +1,89 @@
+Date : 2025-11-26 22:25:38
+Directory : /home/zsigsza/Documents/Projects/partsofluck/src
+Total : 39 files,  808 codes, -8 comments, 113 blanks, all 913 lines
+
+Languages
++----------------+------------+------------+------------+------------+------------+
+| language       | files      | code       | comment    | blank      | total      |
++----------------+------------+------------+------------+------------+------------+
+| TypeScript     |         38 |        777 |         -8 |        111 |        880 |
+| TypeScript JSX |          1 |         31 |          0 |          2 |         33 |
++----------------+------------+------------+------------+------------+------------+
+
+Directories
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                         | files      | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                            |         39 |        808 |         -8 |        113 |        913 |
+| client                                                                                       |          7 |        119 |          3 |         20 |        142 |
+| client/controllers                                                                           |          1 |        -45 |          0 |         -4 |        -49 |
+| client/effects                                                                               |          4 |        138 |          3 |         24 |        165 |
+| client/store                                                                                 |          1 |         -5 |          0 |         -2 |         -7 |
+| client/store/round                                                                           |          1 |         -5 |          0 |         -2 |         -7 |
+| client/ui                                                                                    |          1 |         31 |          0 |          2 |         33 |
+| client/ui/components                                                                         |          1 |         31 |          0 |          2 |         33 |
+| client/ui/components/premade                                                                 |          1 |         31 |          0 |          2 |         33 |
+| server                                                                                       |         16 |        327 |        -22 |         49 |        354 |
+| server/components                                                                            |          1 |         23 |          0 |          4 |         27 |
+| server/components/items                                                                      |          1 |         23 |          0 |          4 |         27 |
+| server/constants                                                                             |          1 |          5 |          0 |          0 |          5 |
+| server/disasters                                                                             |          8 |        252 |         -1 |         44 |        295 |
+| server/services                                                                              |          3 |        112 |          7 |         12 |        131 |
+| server/store                                                                                 |          1 |         -9 |          0 |         -3 |        -12 |
+| server/store/round                                                                           |          1 |         -9 |          0 |         -3 |        -12 |
+| server/utils                                                                                 |          2 |        -56 |        -28 |         -8 |        -92 |
+| shared                                                                                       |         16 |        362 |         11 |         44 |        417 |
+| shared/abilities                                                                             |          4 |         37 |          0 |          4 |         41 |
+| shared/classes                                                                               |          1 |          4 |          0 |          0 |          4 |
+| shared/constants                                                                             |          2 |          2 |          0 |         -1 |          1 |
+| shared/store                                                                                 |          2 |        107 |          1 |         17 |        125 |
+| shared/store/round                                                                           |          2 |        107 |          1 |         17 |        125 |
+| shared/types                                                                                 |          3 |         44 |          0 |          3 |         47 |
+| shared/utils                                                                                 |          4 |        168 |         10 |         21 |        199 |
++----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++----------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| filename                                                                                     | language       | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/effect-controller.ts     | TypeScript     |        -45 |          0 |         -4 |        -49 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/effects/card.ts                      | TypeScript     |         52 |          0 |         13 |         65 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/effects/explosion.ts                 | TypeScript     |         33 |          0 |          6 |         39 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/effects/shockwave.ts                 | TypeScript     |          1 |          0 |          0 |          1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/effects/snipe.ts                     | TypeScript     |         52 |          3 |          5 |         60 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/store/round/round-selector.ts        | TypeScript     |         -5 |          0 |         -2 |         -7 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/charge-bar.tsx | TypeScript JSX |         31 |          0 |          2 |         33 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/components/items/taco-component.ts   | TypeScript     |         23 |          0 |          4 |         27 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/constants/default-data.ts            | TypeScript     |          5 |          0 |          0 |          5 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/black-hole.ts              | TypeScript     |          0 |         -1 |         -2 |         -3 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-movedown.ts           | TypeScript     |          8 |          0 |         -1 |          7 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-moveup.ts             | TypeScript     |          6 |          0 |         -1 |          5 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/part-rotation.ts           | TypeScript     |         13 |          0 |          1 |         14 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/rocket.ts                  | TypeScript     |         92 |          0 |         20 |        112 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/sniper.ts                  | TypeScript     |         62 |          0 |         12 |         74 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/taco-rain.ts               | TypeScript     |         80 |          0 |         19 |         99 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/disasters/ufo.ts                     | TypeScript     |         -9 |          0 |         -4 |        -13 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/ability-service.ts          | TypeScript     |         50 |         -4 |          4 |         50 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/event-service.ts            | TypeScript     |         30 |         -3 |          3 |         30 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/round-service.ts            | TypeScript     |         32 |         14 |          5 |         51 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/store/round/round-selector.ts        | TypeScript     |         -9 |          0 |         -3 |        -12 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/utils/effects.ts                     | TypeScript     |        -68 |        -28 |        -14 |       -110 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/utils/hitboxes.ts                    | TypeScript     |         12 |          0 |          6 |         18 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/abilities/holdable.ts                | TypeScript     |        -16 |          0 |         -3 |        -19 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/abilities/index.ts                   | TypeScript     |         -2 |          0 |          0 |         -2 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/abilities/tarot-cards.ts             | TypeScript     |         71 |          0 |         10 |         81 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/abilities/test.ts                    | TypeScript     |        -16 |          0 |         -3 |        -19 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/classes/disaster.ts                  | TypeScript     |          4 |          0 |          0 |          4 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/images.ts                  | TypeScript     |          7 |          0 |          0 |          7 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/shop.ts                    | TypeScript     |         -5 |          0 |         -1 |         -6 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-selector.ts        | TypeScript     |         34 |          0 |          9 |         43 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-slice.ts           | TypeScript     |         73 |          1 |          8 |         82 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/types/effects.ts                     | TypeScript     |         17 |          0 |          3 |         20 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/types/replicatedstorage.d.ts         | TypeScript     |         26 |          0 |          0 |         26 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/types/workspace.d.ts                 | TypeScript     |          1 |          0 |          0 |          1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/math.ts                        | TypeScript     |          6 |          0 |          3 |          9 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/object.ts                      | TypeScript     |        133 |          6 |         11 |        150 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/playerutil.ts                  | TypeScript     |          7 |          0 |          3 |         10 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/promise.ts                     | TypeScript     |         22 |          4 |          4 |         30 |
+| Total                                                                                        |                |        808 |         -8 |        113 |        913 |
++----------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+

@@ -1,0 +1,200 @@
+{
+	"parser": "@typescript-eslint/parser",
+	"parserOptions": {
+		"jsx": true,
+		"useJSXTextNode": true,
+		"ecmaVersion": 2018,
+		"sourceType": "module",
+		"project": "./tsconfig.json"
+	},
+	"ignorePatterns": [
+		"/out"
+	],
+	"plugins": [
+		"@typescript-eslint",
+		"roblox-ts",
+		"prettier",
+		"unused-imports",
+		"jsx-a11y"
+	],
+	"extends": [
+		"eslint:recommended",
+		"plugin:@typescript-eslint/recommended",
+		"plugin:roblox-ts/recommended",
+		"plugin:prettier/recommended",
+		"plugin:react/recommended",
+		"plugin:react/jsx-runtime",
+		"plugin:@cspell/recommended",
+		"plugin:naming/recommended",
+		"plugin:perfectionist/recommended-line-length-legacy"
+	],
+	"settings": {
+		"react": {
+			"version": "17.2.1"
+		},
+		"@cspell/spellchecker": [{
+      		"dictionaries": [
+      		  "custom"
+      		],
+      		"dictionaryDefinitions": [
+      	  	{
+      	    	"name": "custom",
+      	    	"path": "custom-words.txt",
+      	    	"addWords": true
+      		}
+      	],
+		  "import": [
+			"@isentinel/dict-roblox/cspell-ext.json",
+			"@isentinel/dict-rbxts/cspell-ext.json"
+		]
+    }]
+	},
+	"rules": {
+		"@typescript-eslint/naming-convention": [
+			"warn",
+			{
+				"selector": "class",
+				"format": ["PascalCase"]
+			},
+			{
+				"selector": "classMethod",
+				"format": ["camelCase"]
+			},
+			{
+				"selector": "classProperty",
+				"format": ["camelCase"]
+			},
+			{
+				"selector": "enum",
+				"format": ["PascalCase"]
+			},
+			{
+				"selector": "enumMember",
+				"format": ["PascalCase"]
+			},
+			{
+				"selector": "function",
+				"modifiers": ["exported"],
+				"format": ["PascalCase", "camelCase"],
+				"custom": {
+					"regex": "^(use[A-Z][a-zA-Z0-9]*|select[A-Z][a-zA-Z0-9]*|[A-Z][a-zA-Z0-9]*)$",
+					"match": true
+				}
+			},
+			{
+				"selector": "interface",
+				"format": ["PascalCase"],
+				"leadingUnderscore": "allowSingleOrDouble",
+				"trailingUnderscore": "allowSingleOrDouble"
+			},
+			{
+				"selector": "objectLiteralMethod",
+				"format": ["PascalCase", "camelCase"]
+			},
+			{
+				"selector": "objectLiteralProperty",
+				"format": ["PascalCase", "camelCase"]
+			},
+			{
+				"selector": "objectLiteralProperty",
+				"format": ["PascalCase", "camelCase"]
+			},
+			{
+				"selector": "parameter",
+				"format": ["camelCase"]
+			},
+			{
+				"selector": "parameter",
+				"modifiers": ["destructured"],
+				"format": ["camelCase", "PascalCase"]
+			},
+			{
+				"selector": "parameterProperty",
+				"format": ["camelCase"]
+			},
+			{
+				"selector": "typeAlias",
+				"format": ["StrictPascalCase"]
+			},
+			{
+				"selector": "typeMethod",
+				"format": ["StrictPascalCase", "strictCamelCase"],
+				"custom": {
+					"regex": "^(on[A-Z][a-zA-Z0-9]*|[A-Z][a-zA-Z0-9]*)$",
+					"match": true
+				}
+			},
+			{
+				"selector": "typeParameter",
+				"format": ["StrictPascalCase"]
+			},
+			{
+				"selector": "typeProperty",
+				"format": ["strictCamelCase", "StrictPascalCase", "UPPER_CASE"],
+				"leadingUnderscore": "allowSingleOrDouble",
+				"trailingUnderscore": "allowSingleOrDouble"
+			},
+			{
+				"selector": "typeProperty",
+				"format": ["strictCamelCase", "StrictPascalCase", "UPPER_CASE"],
+				"leadingUnderscore": "allowSingleOrDouble",
+				"trailingUnderscore": "allowSingleOrDouble"
+			},
+
+			
+			{
+				"selector": "variable",
+				"format": ["UPPER_CASE"],
+				"types": ["boolean", "number", "string"],
+				"modifiers": ["exported", "const"]
+			}
+		],
+		"naming/case": ["error", {
+			"match": ["kebab"],
+			"validateFolders": false
+		}],
+		"prettier/prettier": "warn",
+		"react/no-unknown-property": "off",
+		"roblox-ts/lua-truthiness": "off",
+		"react/self-closing-comp": "warn",
+		"unused-imports/no-unused-imports": "warn",
+        "@typescript-eslint/no-unused-vars": [
+            "warn",
+            {
+                "vars": "all",
+                "varsIgnorePattern": "^_",
+                "args": "after-used",
+                "argsIgnorePattern": "^_"
+            }
+        ],
+		"react/jsx-uses-react": "warn",
+		"react/jsx-uses-vars": "warn",
+		"perfectionist/sort-exports": [
+			"error",
+			{
+			  "type": "alphabetical"
+			}
+		],
+		"perfectionist/sort-modules": "off",
+		"perfectionist/sort-classes": "off",
+		"no-restricted-imports": [
+			"error",
+			{
+			  "patterns": [
+				{
+				  "group": ["./", "../"],
+				  "message": "Relative imports are not allowed."
+				}
+			  ]
+			}
+		]
+	},
+	"overrides": [
+		{
+		  "files": ["**/index.ts"],
+		  "rules": {
+			"no-restricted-imports": "off"
+		  }
+		}
+	]
+}

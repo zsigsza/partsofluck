@@ -1,0 +1,69 @@
+Date : 2025-10-13 20:07:13
+Directory : /home/zsigsza/Documents/Projects/partsofluck/src
+Total : 24 files,  271 codes, 5 comments, 53 blanks, all 329 lines
+
+Languages
++----------------+------------+------------+------------+------------+------------+
+| language       | files      | code       | comment    | blank      | total      |
++----------------+------------+------------+------------+------------+------------+
+| TypeScript JSX |          7 |        167 |         -1 |         18 |        184 |
+| TypeScript     |         16 |        104 |          6 |         33 |        143 |
+| Luau           |          1 |          0 |          0 |          2 |          2 |
++----------------+------------+------------+------------+------------+------------+
+
+Directories
++---------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                    | files      | code       | comment    | blank      | total      |
++---------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                       |         24 |        271 |          5 |         53 |        329 |
+| client                                                                                                  |         10 |        178 |         -1 |         20 |        197 |
+| client/controllers                                                                                      |          2 |          8 |          0 |          2 |         10 |
+| client/ui                                                                                               |          7 |        167 |         -1 |         18 |        184 |
+| client/ui/app                                                                                           |          1 |         -1 |          0 |          0 |         -1 |
+| client/ui/components                                                                                    |          5 |        121 |         -1 |         13 |        133 |
+| client/ui/components/premade                                                                            |          3 |        117 |          2 |         13 |        132 |
+| client/ui/components/utils                                                                              |          2 |          4 |         -3 |          0 |          1 |
+| client/ui/stories                                                                                       |          1 |         47 |          0 |          5 |         52 |
+| client/ui/stories/testing                                                                               |          1 |         47 |          0 |          5 |         52 |
+| client/utils                                                                                            |          1 |          3 |          0 |          0 |          3 |
+| server                                                                                                  |          3 |         -7 |          2 |          1 |         -4 |
+| server/services                                                                                         |          3 |         -7 |          2 |          1 |         -4 |
+| shared                                                                                                  |         11 |        100 |          4 |         32 |        136 |
+| shared (Files)                                                                                          |          1 |          1 |          0 |          0 |          1 |
+| shared/constants                                                                                        |          2 |        -14 |          0 |          0 |        -14 |
+| shared/store                                                                                            |          2 |         19 |          0 |          6 |         25 |
+| shared/store/round                                                                                      |          2 |         19 |          0 |          6 |         25 |
+| shared/types                                                                                            |          2 |          9 |          3 |          4 |         16 |
+| shared/utils                                                                                            |          4 |         85 |          1 |         22 |        108 |
++---------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++---------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| filename                                                                                                | language       | code       | comment    | blank      | total      |
++---------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/gui-controller.ts                   | TypeScript     |         19 |          0 |          4 |         23 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/guiopener-controller.ts             | TypeScript     |        -11 |          0 |         -2 |        -13 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/app/app.tsx                                  | TypeScript JSX |         -1 |          0 |          0 |         -1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/leaderboard-container.tsx | TypeScript JSX |        119 |          2 |         13 |        134 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/round-music.tsx           | TypeScript JSX |         -1 |          0 |          0 |         -1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/top-info.tsx              | TypeScript JSX |         -1 |          0 |          0 |         -1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/utils/animated-show.tsx           | TypeScript JSX |          1 |          0 |          0 |          1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/utils/object-viewport.tsx         | TypeScript JSX |          3 |         -3 |          0 |          0 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/ui/stories/testing/luck.story.tsx               | TypeScript JSX |         47 |          0 |          5 |         52 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/client/utils/draw.ts                                   | TypeScript     |          3 |          0 |          0 |          3 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/ability-service.ts                     | TypeScript     |         -1 |          0 |          0 |         -1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/round-service.ts                       | TypeScript     |         -6 |          1 |          1 |         -4 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/server/services/shop-service.ts                        | TypeScript     |          0 |          1 |          0 |          1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/shop.ts                               | TypeScript     |        -15 |          0 |         -1 |        -16 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/theme.ts                              | TypeScript     |          1 |          0 |          1 |          2 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/remotes.ts                                      | TypeScript     |          1 |          0 |          0 |          1 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-selector.ts                   | TypeScript     |         14 |          0 |          4 |         18 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-slice.ts                      | TypeScript     |          5 |          0 |          2 |          7 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/types/common.d.ts                               | TypeScript     |          4 |          3 |          3 |         10 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/types/replicatedstorage.d.ts                    | TypeScript     |          5 |          0 |          1 |          6 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/formatting.ts                             | TypeScript     |         12 |          0 |          1 |         13 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/math.ts                                   | TypeScript     |         17 |          0 |         11 |         28 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/object-utils.lua                          | Luau           |          0 |          0 |          2 |          2 |
+| /home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/playerutil.ts                             | TypeScript     |         56 |          1 |          8 |         65 |
+| Total                                                                                                   |                |        271 |          5 |         53 |        329 |
++---------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+

@@ -1,0 +1,65 @@
+import UltraWideContainer from "client/ui/components/utils/ultra-wide-container";
+import Group from "client/ui/components/primitive/group";
+import { IS_EDIT } from "shared/constants/game";
+import React from "@rbxts/react";
+
+export interface LayerProps extends React.PropsWithChildren {
+	/**
+	 * Whether or not to constraint ultra wide monitors to 16:9.
+	 *
+	 * @default true
+	 */
+	clampUltraWide?: boolean;
+	ignoreGuiInset?: boolean;
+	/** The display order of the layer. */
+	displayOrder?: number;
+	visible?: boolean;
+}
+
+/**
+ * Renders a collection of components under a screengui.
+ *
+ * If the game is running, the components are rendered under a `screengui`
+ * object, otherwise they are rendered under a `Group` object while in edit mode
+ * for storybook support.
+ *
+ * @example
+ *
+ * ```tsx
+ * <Layer displayOrder={1}>
+ * 	<TextButton Text="Button 1" />
+ * 	<TextButton Text="Button 2" />
+ * </Layer>;
+ * ```
+ *
+ * @param props - The component props.
+ * @returns The rendered Layer component.
+ * @note By default, the `clampUltraWide` property is set to `true`. This means
+ * that the layer will be constrained to a 16:9 aspect ratio on ultra wide
+ * monitors. If you want to disable this behavior, set `LayerProps#clampUltraWide` to `false`.
+ *
+ * @component
+ *
+ * @see https://developer.roblox.com/en-us/api-reference/class/ScreenGui
+ */
+export default function Layer({
+	clampUltraWide = false,
+	ignoreGuiInset = true,
+	displayOrder,
+	children,
+	visible,
+}: Readonly<LayerProps>): React.ReactNode {
+	return IS_EDIT ? (
+		<Group visible={visible}>{clampUltraWide ? <UltraWideContainer>{children}</UltraWideContainer> : children}</Group>
+	) : (
+		<screengui
+			IgnoreGuiInset={ignoreGuiInset}
+			DisplayOrder={displayOrder}
+			ZIndexBehavior="Sibling"
+			ResetOnSpawn={false}
+			Enabled={visible}
+		>
+			{clampUltraWide ? <UltraWideContainer>{children}</UltraWideContainer> : children}
+		</screengui>
+	);
+}

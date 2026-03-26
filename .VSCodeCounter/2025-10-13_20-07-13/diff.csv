@@ -1,0 +1,26 @@
+"filename", "language", "TypeScript", "Luau", "TypeScript JSX", "comment", "blank", "total"
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/gui-controller.ts", "TypeScript", 19, 0, 0, 0, 4, 23
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/controllers/guiopener-controller.ts", "TypeScript", -11, 0, 0, 0, -2, -13
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/app/app.tsx", "TypeScript JSX", 0, 0, -1, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/leaderboard-container.tsx", "TypeScript JSX", 0, 0, 119, 2, 13, 134
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/round-music.tsx", "TypeScript JSX", 0, 0, -1, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/premade/top-info.tsx", "TypeScript JSX", 0, 0, -1, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/utils/animated-show.tsx", "TypeScript JSX", 0, 0, 1, 0, 0, 1
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/components/utils/object-viewport.tsx", "TypeScript JSX", 0, 0, 3, -3, 0, 0
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/ui/stories/testing/luck.story.tsx", "TypeScript JSX", 0, 0, 47, 0, 5, 52
+"/home/zsigsza/Documents/Projects/partsofluck/src/client/utils/draw.ts", "TypeScript", 3, 0, 0, 0, 0, 3
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/ability-service.ts", "TypeScript", -1, 0, 0, 0, 0, -1
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/round-service.ts", "TypeScript", -6, 0, 0, 1, 1, -4
+"/home/zsigsza/Documents/Projects/partsofluck/src/server/services/shop-service.ts", "TypeScript", 0, 0, 0, 1, 0, 1
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/shop.ts", "TypeScript", -15, 0, 0, 0, -1, -16
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/constants/theme.ts", "TypeScript", 1, 0, 0, 0, 1, 2
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/remotes.ts", "TypeScript", 1, 0, 0, 0, 0, 1
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-selector.ts", "TypeScript", 14, 0, 0, 0, 4, 18
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/store/round/round-slice.ts", "TypeScript", 5, 0, 0, 0, 2, 7
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/types/common.d.ts", "TypeScript", 4, 0, 0, 3, 3, 10
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/types/replicatedstorage.d.ts", "TypeScript", 5, 0, 0, 0, 1, 6
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/formatting.ts", "TypeScript", 12, 0, 0, 0, 1, 13
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/math.ts", "TypeScript", 17, 0, 0, 0, 11, 28
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/object-utils.lua", "Luau", 0, 0, 0, 0, 2, 2
+"/home/zsigsza/Documents/Projects/partsofluck/src/shared/utils/playerutil.ts", "TypeScript", 56, 0, 0, 1, 8, 65
+"Total", "-", 104, 0, 167, 5, 53, 329
